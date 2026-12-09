@@ -3,7 +3,7 @@
   "year": 2025,
   "round": "Final",
   "roundOrder": 2,
-  "tagsVerified": false,
+  "tagsVerified": true,
   "problems": [
     {
       "code": "A",
@@ -24,7 +24,7 @@
       "title": "Mencari Posisi Jendela (Mudah)",
       "timeLimit": "1 detik",
       "memoryLimit": "128 MB",
-      "difficulty": 2300,
+      "difficulty": 1900,
       "tags": [
         "expected-value",
         "closed-form",
@@ -39,11 +39,11 @@
       "title": "Mencari Posisi Jendela (Sulit)",
       "timeLimit": "1 detik",
       "memoryLimit": "128 MB",
-      "difficulty": 2700,
+      "difficulty": 2400,
       "tags": [
         "expected-value",
+        "closed-form",
         "contribution-technique",
-        "combinatorics",
         "modular-arithmetic"
       ],
       "links": {
@@ -59,6 +59,7 @@
       "tags": [
         "counting-colorings",
         "combinatorics",
+        "case-analysis",
         "binary-exponentiation"
       ],
       "links": {
@@ -70,7 +71,7 @@
       "title": "Mencari Bendera",
       "timeLimit": "1 detik",
       "memoryLimit": "64 MB",
-      "difficulty": 900,
+      "difficulty": 800,
       "tags": [
         "implementation"
       ],
@@ -83,13 +84,12 @@
       "title": "Mencari Listrik 1",
       "timeLimit": "3 detik",
       "memoryLimit": "1024 MB",
-      "difficulty": 2300,
+      "difficulty": 2100,
       "tags": [
-        "chebyshev-distance",
         "offline-queries",
         "sweep-line",
-        "fenwick-tree",
-        "coordinate-compression"
+        "coordinate-compression",
+        "segment-tree"
       ],
       "links": {
         "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/E1"
@@ -102,8 +102,8 @@
       "memoryLimit": "1024 MB",
       "difficulty": 2000,
       "tags": [
-        "multi-source-bfs",
-        "sqrt-decomposition"
+        "fenwick-tree",
+        "segment-tree"
       ],
       "links": {
         "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/E2"
@@ -118,8 +118,9 @@
       "tags": [
         "sprague-grundy",
         "game-theory",
-        "sieve",
-        "prime-factorization"
+        "nim",
+        "prime-factorization",
+        "sieve"
       ],
       "links": {
         "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/F"
@@ -130,10 +131,10 @@
       "title": "Mencari Duplikat (Mudah)",
       "timeLimit": "3.5 detik",
       "memoryLimit": "1024 MB",
-      "difficulty": 2600,
+      "difficulty": 2500,
       "tags": [
         "counting-dp",
-        "combinatorics"
+        "hash-map"
       ],
       "links": {
         "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/G1"
@@ -144,10 +145,11 @@
       "title": "Mencari Duplikat (Sulit)",
       "timeLimit": "6 detik",
       "memoryLimit": "1024 MB",
-      "difficulty": 3000,
+      "difficulty": 2800,
       "tags": [
         "counting-dp",
-        "combinatorics"
+        "prefix-sum",
+        "hash-map"
       ],
       "links": {
         "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/G2"
