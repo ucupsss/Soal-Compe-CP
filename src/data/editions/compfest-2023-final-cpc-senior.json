@@ -1,0 +1,105 @@
+{
+  "series": "compfest",
+  "year": 2023,
+  "name": "COMPFEST 15",
+  "round": "Final CPC Senior",
+  "roundOrder": 4,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Autosintesis",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Ball-Stackable",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/B"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Ditentukan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Efek Anti Jerawat",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Finansial Buah",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Gol Kejayaan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Helm di Cahaya Malam",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/H"
+      }
+    },
+    {
+      "code": "I",
+      "title": "Ikan Badut Tak Tentu",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/I"
+      }
+    },
+    {
+      "code": "J",
+      "title": "Joyboard",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/J"
+      }
+    },
+    {
+      "code": "K",
+      "title": "Kansas vs. Dallas",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/K"
+      }
+    },
+    {
+      "code": "L",
+      "title": "Leksikromatografi",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/L"
+      }
+    },
+    {
+      "code": "M",
+      "title": "Matriks Pertahanan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-15-scpc-final/M"
+      }
+    }
+  ]
+}

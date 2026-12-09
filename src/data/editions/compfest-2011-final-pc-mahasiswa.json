@@ -1,0 +1,72 @@
+{
+  "series": "compfest",
+  "year": 2011,
+  "round": "Final PC Mahasiswa",
+  "roundOrder": 4,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Segiempat Terluas",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Pelat Terbalik",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Gajah Catur",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Lho?",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Jalan-Jalan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Robot Pos",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Arsitek Perumahan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Si A, Si B, Si C II",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-final/H"
+      }
+    }
+  ]
+}

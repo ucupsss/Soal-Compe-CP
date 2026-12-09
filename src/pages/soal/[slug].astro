@@ -1,0 +1,76 @@
+---
+import Base from '../../layouts/Base.astro';
+import { PageBreadcrumb } from '../../components/bits';
+import { ProblemFacts, ProblemOnTlx, ProblemPager, ProblemPdf } from '../../components/problem-view';
+import { TagSpoiler } from '../../components/tag-spoiler';
+import { problems } from '../../lib/data';
+import type { Problem } from '../../lib/data';
+import { href } from '../../lib/url';
+import { toRow } from '../../lib/view';
+
+export function getStaticPaths() {
+  return problems.map((problem) => ({ params: { slug: problem.slug }, props: { problem } }));
+}
+
+interface Props {
+  problem: Problem;
+}
+const { problem: p } = Astro.props;
+const e = p.edition;
+const row = toRow(p);
+const i = e.problems.indexOf(p);
+const pagerLink = (q?: Problem) =>
+  q ? { code: q.code, title: q.title, href: href(`/soal/${q.slug}/`) } : undefined;
+const heading = p.code ? `${p.code}. ${p.title}` : p.title;
+---
+
+<Base title={`${heading} — ${e.label}`} description={`${p.title}, soal dari ${e.label}.`}>
+  <PageBreadcrumb
+    items={[
+      { label: 'Lomba', href: href('/lomba/') },
+      { label: e.series.name, href: href(`/lomba/${e.series.slug}/`) },
+      { label: `${e.year} ${e.round}`, href: href(`/lomba/${e.series.slug}/#${e.slug}`) },
+      { label: p.code || p.title },
+    ]}
+  />
+
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <h1 class="font-heading text-3xl leading-tight font-extrabold tracking-tight text-balance sm:text-[2.6rem]">
+      {p.code && <span class="mr-2 align-[0.12em] font-mono text-[0.6em] font-medium text-primary">{p.code}</span>}{
+        p.title
+      }
+    </h1>
+    <ProblemPager prev={pagerLink(e.problems[i - 1])} next={pagerLink(e.problems[i + 1])} />
+  </div>
+
+  <div class="mt-6">
+    <ProblemFacts
+      timeLimit={p.timeLimit}
+      memoryLimit={p.memoryLimit}
+      difficulty={row.difficulty}
+      level={row.level}
+      tlx={row.tlx}
+      codeforces={row.codeforces}
+    />
+  </div>
+
+  {
+    row.tags.length > 0 && (
+      <div class="mt-3">
+        <TagSpoiler client:load tags={row.tags} note={e.tagNote} />
+      </div>
+    )
+  }
+
+  <div class="mt-6">
+    {
+      row.pdf ? (
+        <ProblemPdf src={row.pdf} title={p.title} downloadName={`${p.slug}.pdf`} />
+      ) : row.tlx ? (
+        <ProblemOnTlx href={row.tlx} />
+      ) : (
+        <p class="py-12 text-center text-muted-foreground">Teks soal belum tersedia.</p>
+      )
+    }
+  </div>
+</Base>

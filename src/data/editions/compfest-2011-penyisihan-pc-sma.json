@@ -1,0 +1,32 @@
+{
+  "series": "compfest",
+  "year": 2011,
+  "round": "Penyisihan PC SMA",
+  "roundOrder": 1,
+  "problems": [
+    {
+      "code": "C",
+      "title": "Tepuk 7",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-jpc-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "ABCDEF Pangkat 5",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-jpc-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Menyogok Pelanggan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-jpc-penyisihan/E"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import { PageBreadcrumb, TagToggle } from '../../components/bits';
+import { ProblemTable } from '../../components/problem-table';
+import { Badge } from '../../components/ui/badge';
+import { buttonVariants } from '../../components/ui/button';
+import { editionsOf, seriesList } from '../../lib/data';
+import type { Series } from '../../lib/data';
+import { href } from '../../lib/url';
+import { toRow } from '../../lib/view';
+
+export function getStaticPaths() {
+  return seriesList.map((series) => ({ params: { series: series.slug }, props: { series } }));
+}
+
+interface Props {
+  series: Series;
+}
+const { series } = Astro.props;
+const eds = editionsOf(series.slug);
+const years = [...new Set(eds.map((e) => e.year))];
+const total = eds.reduce((n, e) => n + e.problems.length, 0);
+---
+
+<Base title={series.name} description={`Arsip soal ${series.name} dari tahun ke tahun.`}>
+  <PageBreadcrumb items={[{ label: 'Lomba', href: href('/lomba/') }, { label: series.name }]} />
+
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div>
+      <h1 class="font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">{series.name}</h1>
+      <p class="mt-3 text-foreground/75">{[series.fullName, series.organizer].filter(Boolean).join(' · ')}</p>
+      <div class="mt-3 flex gap-1.5">
+        <Badge variant="outline" className="rounded-md bg-card/70 font-mono font-normal">{eds.length} edisi</Badge>
+        <Badge variant="outline" className="rounded-md bg-card/70 font-mono font-normal">{total} soal</Badge>
+      </div>
+    </div>
+    <TagToggle />
+  </div>
+
+  {
+    years.length > 1 && (
+      <nav class="mt-6 flex flex-wrap gap-1.5" aria-label="Lompat ke tahun">
+        {years.map((y) => (
+          <a href={`#${y}`} class={buttonVariants({ variant: 'outline', size: 'xs', className: 'bg-card/70 font-mono' })}>
+            {y}
+          </a>
+        ))}
+      </nav>
+    )
+  }
+
+  {
+    years.map((y) => (
+      <section class="mt-12 grid gap-x-6 gap-y-4 md:grid-cols-[7.5rem_minmax(0,1fr)]" id={String(y)}>
+        <h2 class="font-heading text-4xl leading-none font-extrabold tracking-tight md:sticky md:top-20 md:self-start">
+          {y}
+          {eds.find((e) => e.year === y && e.name) && (
+            <span class="mt-2 block font-mono text-xs font-normal tracking-normal text-muted-foreground">
+              {eds.find((e) => e.year === y && e.name)?.name}
+            </span>
+          )}
+        </h2>
+        <div class="space-y-10">
+          {eds
+            .filter((e) => e.year === y)
+            .map((e) => (
+              <article id={e.slug}>
+                <header class="mb-3 flex items-baseline justify-between gap-4">
+                  <h3 class="text-lg font-semibold">{e.round}</h3>
+                  <span class="font-mono text-xs text-muted-foreground">{e.problems.length} soal</span>
+                </header>
+                <ProblemTable rows={e.problems.map(toRow)} />
+              </article>
+            ))}
+        </div>
+      </section>
+    ))
+  }
+
+  {eds.length === 0 && <p class="mt-12 text-center text-muted-foreground">Belum ada soal untuk lomba ini.</p>}
+</Base>

@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ProblemBrowser } from '../../components/problem-browser';
+import { DIFFICULTY_BANDS, problems, seriesList } from '../../lib/data';
+import { toRow, usedTagGroups } from '../../lib/view';
+---
+
+<Base title="Soal" description="Cari soal berdasarkan judul, lomba, tingkat kesulitan, dan tag.">
+  <h1 class="font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">Soal</h1>
+  <p class="mt-3 max-w-xl text-foreground/75">
+    Saring berdasarkan lomba, tingkat kesulitan, dan tag. Memilih beberapa tag berarti soal harus punya semuanya.
+  </p>
+
+  <div class="mt-8">
+    <ProblemBrowser
+      client:load
+      rows={problems.map(toRow)}
+      series={seriesList.map((s) => ({ slug: s.slug, name: s.name }))}
+      bands={DIFFICULTY_BANDS}
+      tagGroups={usedTagGroups()}
+    />
+  </div>
+</Base>

@@ -1,0 +1,81 @@
+{
+  "series": "compfest",
+  "year": 2016,
+  "name": "COMPFEST 8",
+  "round": "Penyisihan CPC Senior",
+  "roundOrder": 2,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Olimpiade Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Baskom Mania",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Menyelamatkan Mbak Miku",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Bayi Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Efek Domino",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Friend-Score",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Go Come On Go",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Badak Lompat",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/H"
+      }
+    },
+    {
+      "code": "I",
+      "title": "Pertukaran Bebek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-8-scpc-penyisihan/I"
+      }
+    }
+  ]
+}

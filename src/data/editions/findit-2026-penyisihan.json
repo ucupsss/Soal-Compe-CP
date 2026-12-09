@@ -1,0 +1,123 @@
+{
+  "series": "findit",
+  "year": 2026,
+  "round": "Penyisihan",
+  "roundOrder": 1,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Mencari Avrah Ardyanya",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "a.pdf",
+      "difficulty": 2100,
+      "tags": [
+        "segment-tree",
+        "lazy-propagation",
+        "segment-tree-descent",
+        "bitwise"
+      ],
+      "links": {}
+    },
+    {
+      "code": "B",
+      "title": "Mencari Worldline",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "pdf": "b.pdf",
+      "difficulty": 2500,
+      "tags": [
+        "combinatorics",
+        "binary-exponentiation",
+        "sqrt-distinct",
+        "sorting"
+      ],
+      "links": {}
+    },
+    {
+      "code": "C",
+      "title": "Mencari MyKisah",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "c.pdf",
+      "difficulty": 2700,
+      "tags": [
+        "combinatorics",
+        "egf",
+        "labeled-forests"
+      ],
+      "links": {}
+    },
+    {
+      "code": "D",
+      "title": "Mencari Urutan Pembersihan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "pdf": "d.pdf",
+      "difficulty": 1700,
+      "tags": [
+        "hook-length",
+        "linear-extensions"
+      ],
+      "links": {}
+    },
+    {
+      "code": "E",
+      "title": "Mencari Jalan Keluar",
+      "timeLimit": "3 detik",
+      "memoryLimit": "128 MB",
+      "pdf": "e.pdf",
+      "difficulty": 2500,
+      "tags": [
+        "binary-search-answer",
+        "geometry",
+        "dijkstra",
+        "time-dependent-path"
+      ],
+      "links": {}
+    },
+    {
+      "code": "F",
+      "title": "Mencari Multiverse",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "f.pdf",
+      "difficulty": 2100,
+      "tags": [
+        "stars-and-bars",
+        "inclusion-exclusion",
+        "combinatorics"
+      ],
+      "links": {}
+    },
+    {
+      "code": "G",
+      "title": "Mencari Pola Segitiga",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "pdf": "g.pdf",
+      "difficulty": 1300,
+      "tags": [
+        "closed-form",
+        "binary-exponentiation"
+      ],
+      "links": {}
+    },
+    {
+      "code": "H",
+      "title": "Mencari Duit",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "h.pdf",
+      "difficulty": 2500,
+      "tags": [
+        "expected-value",
+        "order-statistics",
+        "sorting",
+        "fft"
+      ],
+      "links": {}
+    }
+  ]
+}

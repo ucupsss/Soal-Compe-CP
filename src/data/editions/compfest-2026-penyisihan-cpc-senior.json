@@ -1,0 +1,200 @@
+{
+  "series": "compfest",
+  "year": 2026,
+  "name": "COMPFEST 18",
+  "round": "Penyisihan CPC Senior",
+  "roundOrder": 2,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Arsitek Amatir",
+      "tags": [
+        "gcd"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/A"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 900
+    },
+    {
+      "code": "B",
+      "title": "Bisnis Api Unggun",
+      "tags": [
+        "functional-graph",
+        "implementation"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/B"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1400
+    },
+    {
+      "code": "C",
+      "title": "Cara Cepat Tidur",
+      "tags": [
+        "sparse-table",
+        "binary-search",
+        "segment-tree-descent"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/C"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1700
+    },
+    {
+      "code": "D",
+      "title": "Ditumbangkan Tenggat Waktu",
+      "tags": [
+        "interval-dp",
+        "non-crossing-intervals",
+        "weighted-interval-scheduling",
+        "coordinate-compression"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/D"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2200
+    },
+    {
+      "code": "E",
+      "title": "Estimasi Kedatangan",
+      "tags": [
+        "constructive",
+        "shortest-path",
+        "sorting"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/E"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2100
+    },
+    {
+      "code": "F",
+      "title": "Formasi Fibonacci Favorit",
+      "tags": [
+        "fibonacci",
+        "gcd",
+        "harmonic-sum",
+        "offline-queries",
+        "fenwick-tree"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/F"
+      },
+      "timeLimit": "3 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 2500
+    },
+    {
+      "code": "G",
+      "title": "Gapai Mediannya",
+      "tags": [
+        "binary-search-answer",
+        "pm1-transform",
+        "greedy",
+        "prefix-sum"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/G"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 1900
+    },
+    {
+      "code": "H",
+      "title": "Hadiah untuk Harmony",
+      "tags": [
+        "constructive"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/H"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 2200
+    },
+    {
+      "code": "I",
+      "title": "Inspeksi Tak Terhingga",
+      "tags": [
+        "p-adic",
+        "brute-force"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/I"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1700
+    },
+    {
+      "code": "J",
+      "title": "Juara Tunggal",
+      "tags": [
+        "game-theory",
+        "combinatorics"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/J"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2400
+    },
+    {
+      "code": "K",
+      "title": "Kurva Pembunuh",
+      "tags": [
+        "bitmask-dp",
+        "geometry"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/K"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2000
+    },
+    {
+      "code": "L",
+      "title": "Lonicera",
+      "tags": [
+        "interactive",
+        "bit-encoding"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/L"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 2100
+    },
+    {
+      "code": "M",
+      "title": "Mengumpulkan Buku Gaib",
+      "tags": [
+        "fft",
+        "harmonic-sum",
+        "gcd"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-18-scpc-penyisihan/M"
+      },
+      "timeLimit": "4 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2300
+    }
+  ]
+}

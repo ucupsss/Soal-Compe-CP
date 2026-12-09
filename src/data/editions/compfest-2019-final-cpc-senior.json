@@ -1,0 +1,73 @@
+{
+  "series": "compfest",
+  "year": 2019,
+  "name": "COMPFEST 11",
+  "round": "Final CPC Senior",
+  "roundOrder": 4,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Misteri Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Pertahanan Depok",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Membuka Brankas",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Jalan Jalan Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Penyakit Tikus Gila",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Operasi Elang Bondol",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Memindahkan Ibukota",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Menghitung Daerah Kekuasaan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-11-scpc-final/H"
+      }
+    }
+  ]
+}

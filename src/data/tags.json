@@ -1,0 +1,669 @@
+[
+  {
+    "category": "Teknik Dasar",
+    "tags": [
+      {
+        "slug": "implementation",
+        "name": "Implementation"
+      },
+      {
+        "slug": "ad-hoc",
+        "name": "Ad Hoc"
+      },
+      {
+        "slug": "constructive",
+        "name": "Constructive"
+      },
+      {
+        "slug": "sorting",
+        "name": "Sorting"
+      },
+      {
+        "slug": "brute-force",
+        "name": "Brute Force"
+      },
+      {
+        "slug": "permutation-enumeration",
+        "name": "Permutation Enumeration"
+      },
+      {
+        "slug": "bitmask-enumeration",
+        "name": "Bitmask Enumeration"
+      },
+      {
+        "slug": "meet-in-the-middle",
+        "name": "Meet in the Middle"
+      },
+      {
+        "slug": "case-analysis",
+        "name": "Case Analysis"
+      },
+      {
+        "slug": "greedy",
+        "name": "Greedy"
+      },
+      {
+        "slug": "exchange-argument",
+        "name": "Exchange Argument"
+      },
+      {
+        "slug": "deadline-scheduling",
+        "name": "Scheduling with Deadlines"
+      },
+      {
+        "slug": "two-pointers",
+        "name": "Two Pointers"
+      },
+      {
+        "slug": "sweep-line",
+        "name": "Sweep Line"
+      },
+      {
+        "slug": "offline-queries",
+        "name": "Offline Queries"
+      },
+      {
+        "slug": "divide-and-conquer",
+        "name": "Divide and Conquer"
+      },
+      {
+        "slug": "circular-array",
+        "name": "Circular Array"
+      },
+      {
+        "slug": "difference-array",
+        "name": "Difference Array"
+      },
+      {
+        "slug": "median-trick",
+        "name": "Median Minimizes Absolute Deviation"
+      },
+      {
+        "slug": "binary-search",
+        "name": "Binary Search"
+      },
+      {
+        "slug": "binary-search-answer",
+        "name": "Binary Search on Answer"
+      },
+      {
+        "slug": "bitwise",
+        "name": "Bitwise Operations"
+      },
+      {
+        "slug": "heuristic",
+        "name": "Heuristic"
+      },
+      {
+        "slug": "simulation",
+        "name": "Simulation"
+      },
+      {
+        "slug": "invariant",
+        "name": "Invariant"
+      },
+      {
+        "slug": "interactive",
+        "name": "Interactive"
+      },
+      {
+        "slug": "bit-encoding",
+        "name": "Bit Encoding"
+      },
+      {
+        "slug": "binary-representation",
+        "name": "Binary Representation"
+      },
+      {
+        "slug": "pm1-transform",
+        "name": "±1 Transform (Median)"
+      },
+      {
+        "slug": "kth-smallest",
+        "name": "K-th Smallest Enumeration"
+      },
+      {
+        "slug": "mos-algorithm",
+        "name": "Mo's Algorithm"
+      },
+      {
+        "slug": "sqrt-distinct",
+        "name": "O(√N) Distinct Values"
+      }
+    ]
+  },
+  {
+    "category": "Struktur Data",
+    "tags": [
+      {
+        "slug": "prefix-sum",
+        "name": "Prefix Sum"
+      },
+      {
+        "slug": "prefix-sum-2d",
+        "name": "2D Prefix Sum"
+      },
+      {
+        "slug": "hash-map",
+        "name": "Hash Map"
+      },
+      {
+        "slug": "priority-queue",
+        "name": "Priority Queue"
+      },
+      {
+        "slug": "monotonic-stack-queue",
+        "name": "Monotonic Stack / Queue"
+      },
+      {
+        "slug": "coordinate-compression",
+        "name": "Coordinate Compression"
+      },
+      {
+        "slug": "dsu",
+        "name": "DSU"
+      },
+      {
+        "slug": "sparse-table",
+        "name": "Sparse Table"
+      },
+      {
+        "slug": "fenwick-tree",
+        "name": "Fenwick Tree"
+      },
+      {
+        "slug": "segment-tree",
+        "name": "Segment Tree"
+      },
+      {
+        "slug": "lazy-propagation",
+        "name": "Lazy Propagation"
+      },
+      {
+        "slug": "li-chao-tree",
+        "name": "Li Chao Tree"
+      },
+      {
+        "slug": "sqrt-decomposition",
+        "name": "Sqrt Decomposition"
+      },
+      {
+        "slug": "small-to-large",
+        "name": "Small to Large"
+      },
+      {
+        "slug": "bitset",
+        "name": "Bitset"
+      },
+      {
+        "slug": "segment-tree-descent",
+        "name": "Segment Tree Descent"
+      },
+      {
+        "slug": "dsu-parity",
+        "name": "DSU with Parity"
+      },
+      {
+        "slug": "misra-gries",
+        "name": "Heavy Hitters (Misra–Gries)"
+      },
+      {
+        "slug": "dsu-rollback",
+        "name": "DSU with Rollback"
+      },
+      {
+        "slug": "weighted-dsu",
+        "name": "DSU with Potentials"
+      }
+    ]
+  },
+  {
+    "category": "Dynamic Programming",
+    "tags": [
+      {
+        "slug": "kadane",
+        "name": "Kadane"
+      },
+      {
+        "slug": "max-sum-subrectangle",
+        "name": "Maximum Sum Subrectangle"
+      },
+      {
+        "slug": "weighted-interval-scheduling",
+        "name": "Weighted Interval Scheduling"
+      },
+      {
+        "slug": "reachability-dp",
+        "name": "Reachability DP"
+      },
+      {
+        "slug": "path-reconstruction",
+        "name": "Path Reconstruction"
+      },
+      {
+        "slug": "counting-dp",
+        "name": "Counting DP"
+      },
+      {
+        "slug": "digit-dp",
+        "name": "Digit DP"
+      },
+      {
+        "slug": "dag-dp",
+        "name": "DP on DAG"
+      },
+      {
+        "slug": "budget-dp",
+        "name": "DP with Budget Dimension"
+      },
+      {
+        "slug": "counting-optimal-paths",
+        "name": "Counting Optimal Paths"
+      },
+      {
+        "slug": "bitmask-dp",
+        "name": "Bitmask DP (TSP)"
+      },
+      {
+        "slug": "sos-dp",
+        "name": "Sum over Subsets DP"
+      },
+      {
+        "slug": "tree-dp",
+        "name": "Tree DP"
+      },
+      {
+        "slug": "rerooting",
+        "name": "Rerooting"
+      },
+      {
+        "slug": "subtree-merging",
+        "name": "Subtree Merging O(N²)"
+      },
+      {
+        "slug": "dp-on-automaton",
+        "name": "DP on Automaton"
+      },
+      {
+        "slug": "dp-optimization",
+        "name": "DP Optimization"
+      },
+      {
+        "slug": "convex-hull-trick",
+        "name": "Convex Hull Trick"
+      },
+      {
+        "slug": "interval-dp",
+        "name": "Interval DP"
+      },
+      {
+        "slug": "small-state-dp",
+        "name": "DP with Small State"
+      },
+      {
+        "slug": "dp-data-structure",
+        "name": "DP + Data Structure Optimization"
+      },
+      {
+        "slug": "aliens-trick",
+        "name": "Aliens Trick (Lagrangian Relaxation)"
+      }
+    ]
+  },
+  {
+    "category": "Graf & Pohon",
+    "tags": [
+      {
+        "slug": "bfs",
+        "name": "BFS"
+      },
+      {
+        "slug": "shortest-path",
+        "name": "Shortest Path"
+      },
+      {
+        "slug": "dijkstra",
+        "name": "Dijkstra"
+      },
+      {
+        "slug": "floyd-warshall",
+        "name": "Floyd–Warshall"
+      },
+      {
+        "slug": "reverse-graph",
+        "name": "Reverse Graph"
+      },
+      {
+        "slug": "game-on-graph",
+        "name": "Game on Graph (Minimax)"
+      },
+      {
+        "slug": "exact-length-walk",
+        "name": "Walk of Exact Length"
+      },
+      {
+        "slug": "de-bruijn-graph",
+        "name": "De Bruijn Graph"
+      },
+      {
+        "slug": "interval-graph",
+        "name": "Interval Graph"
+      },
+      {
+        "slug": "perfect-elimination-ordering",
+        "name": "Perfect Elimination Ordering"
+      },
+      {
+        "slug": "scc",
+        "name": "Strongly Connected Components"
+      },
+      {
+        "slug": "biconnected-components",
+        "name": "Biconnected Components"
+      },
+      {
+        "slug": "max-flow",
+        "name": "Max Flow"
+      },
+      {
+        "slug": "min-cost-flow",
+        "name": "Min Cost Flow"
+      },
+      {
+        "slug": "kruskal-reconstruction-tree",
+        "name": "Kruskal Reconstruction Tree"
+      },
+      {
+        "slug": "lca",
+        "name": "LCA"
+      },
+      {
+        "slug": "binary-lifting",
+        "name": "Binary Lifting"
+      },
+      {
+        "slug": "hld",
+        "name": "Heavy-Light Decomposition"
+      },
+      {
+        "slug": "centroid-decomposition",
+        "name": "Centroid Decomposition"
+      },
+      {
+        "slug": "functional-graph",
+        "name": "Functional Graph"
+      },
+      {
+        "slug": "topological-sort",
+        "name": "Topological Sort"
+      },
+      {
+        "slug": "euler-tour",
+        "name": "Euler Tour"
+      },
+      {
+        "slug": "min-cut-closure",
+        "name": "Maximum Closure (Min Cut)"
+      },
+      {
+        "slug": "non-crossing-intervals",
+        "name": "Non-crossing (Laminar) Intervals"
+      },
+      {
+        "slug": "time-dependent-path",
+        "name": "Time-Dependent Shortest Path"
+      },
+      {
+        "slug": "multi-source-bfs",
+        "name": "Multi-source BFS"
+      },
+      {
+        "slug": "layered-graph",
+        "name": "Layered Graph (State Dijkstra)"
+      },
+      {
+        "slug": "bottleneck-path",
+        "name": "Maximum Bottleneck Path"
+      },
+      {
+        "slug": "dynamic-connectivity",
+        "name": "Offline Dynamic Connectivity"
+      }
+    ]
+  },
+  {
+    "category": "String",
+    "tags": [
+      {
+        "slug": "string-hashing",
+        "name": "String Hashing"
+      },
+      {
+        "slug": "aho-corasick",
+        "name": "Aho–Corasick"
+      },
+      {
+        "slug": "suffix-structure",
+        "name": "Suffix Structure"
+      },
+      {
+        "slug": "manacher",
+        "name": "Manacher's Algorithm"
+      }
+    ]
+  },
+  {
+    "category": "Teori Bilangan",
+    "tags": [
+      {
+        "slug": "modular-arithmetic",
+        "name": "Modular Arithmetic"
+      },
+      {
+        "slug": "gcd",
+        "name": "GCD"
+      },
+      {
+        "slug": "subarray-gcd",
+        "name": "Subarray GCD (O(log) Distinct Values)"
+      },
+      {
+        "slug": "sieve",
+        "name": "Sieve"
+      },
+      {
+        "slug": "euler-totient",
+        "name": "Euler's Totient"
+      },
+      {
+        "slug": "coprime-pairs",
+        "name": "Coprime Pair Enumeration"
+      },
+      {
+        "slug": "diophantine",
+        "name": "Diophantine Equation"
+      },
+      {
+        "slug": "prime-factorization",
+        "name": "Prime Factorization"
+      },
+      {
+        "slug": "divisor-enumeration",
+        "name": "Divisor Enumeration"
+      },
+      {
+        "slug": "harmonic-sum",
+        "name": "Harmonic Sum over Multiples"
+      },
+      {
+        "slug": "p-adic",
+        "name": "p-adic Valuation"
+      }
+    ]
+  },
+  {
+    "category": "Matematika & Kombinatorika",
+    "tags": [
+      {
+        "slug": "combinatorics",
+        "name": "Combinatorics"
+      },
+      {
+        "slug": "matrix-exponentiation",
+        "name": "Matrix Exponentiation"
+      },
+      {
+        "slug": "inclusion-exclusion",
+        "name": "Inclusion–Exclusion"
+      },
+      {
+        "slug": "complementary-counting",
+        "name": "Complementary Counting"
+      },
+      {
+        "slug": "pigeonhole",
+        "name": "Pigeonhole Principle"
+      },
+      {
+        "slug": "probability",
+        "name": "Probability"
+      },
+      {
+        "slug": "game-theory",
+        "name": "Game Theory"
+      },
+      {
+        "slug": "fft",
+        "name": "FFT / NTT"
+      },
+      {
+        "slug": "counting-colorings",
+        "name": "Counting Colorings"
+      },
+      {
+        "slug": "linear-extensions",
+        "name": "Counting Topological Orders"
+      },
+      {
+        "slug": "no-adjacent-equal",
+        "name": "No-Adjacent-Equal Arrangements"
+      },
+      {
+        "slug": "permutation-group",
+        "name": "Permutation Group (Reachability)"
+      },
+      {
+        "slug": "fraction-arithmetic",
+        "name": "Exact Fraction Arithmetic"
+      },
+      {
+        "slug": "piecewise-linear",
+        "name": "Piecewise Linear Function"
+      },
+      {
+        "slug": "geometry",
+        "name": "Geometry"
+      },
+      {
+        "slug": "expected-value",
+        "name": "Expected Value"
+      },
+      {
+        "slug": "contribution-technique",
+        "name": "Contribution Technique"
+      },
+      {
+        "slug": "permutation-cycles",
+        "name": "Permutation Cycles"
+      },
+      {
+        "slug": "vandermonde",
+        "name": "Vandermonde Identity"
+      },
+      {
+        "slug": "fibonacci",
+        "name": "Fibonacci Identities"
+      },
+      {
+        "slug": "lattice-paths",
+        "name": "Lattice Paths"
+      },
+      {
+        "slug": "sprague-grundy",
+        "name": "Sprague–Grundy"
+      },
+      {
+        "slug": "xor-basis",
+        "name": "XOR Linear Basis"
+      },
+      {
+        "slug": "cyclic-convolution",
+        "name": "Cyclic Convolution"
+      },
+      {
+        "slug": "binary-exponentiation",
+        "name": "Binary Exponentiation"
+      },
+      {
+        "slug": "fractional-programming",
+        "name": "Fractional Programming (Dinkelbach)"
+      },
+      {
+        "slug": "recursive-descent",
+        "name": "Recursive Descent on Expansion"
+      },
+      {
+        "slug": "lattice-geometry",
+        "name": "Lattice Geometry"
+      },
+      {
+        "slug": "chebyshev-distance",
+        "name": "Chebyshev Distance"
+      },
+      {
+        "slug": "stars-and-bars",
+        "name": "Stars and Bars"
+      },
+      {
+        "slug": "hook-length",
+        "name": "Hook Length Formula (Trees)"
+      },
+      {
+        "slug": "egf",
+        "name": "Exponential Generating Function"
+      },
+      {
+        "slug": "labeled-forests",
+        "name": "Counting Labeled Forests"
+      },
+      {
+        "slug": "order-statistics",
+        "name": "Order Statistics"
+      },
+      {
+        "slug": "closed-form",
+        "name": "Closed Form from Recurrence"
+      },
+      {
+        "slug": "nim",
+        "name": "Nim"
+      },
+      {
+        "slug": "chip-firing",
+        "name": "Chip-Firing"
+      },
+      {
+        "slug": "convex-hull",
+        "name": "Convex Hull"
+      },
+      {
+        "slug": "minkowski-sum",
+        "name": "Minkowski Sum"
+      },
+      {
+        "slug": "contour-tracing",
+        "name": "Contour Tracing"
+      }
+    ]
+  }
+]

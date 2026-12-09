@@ -1,0 +1,81 @@
+{
+  "series": "compfest",
+  "year": 2020,
+  "name": "COMPFEST 12",
+  "round": "Penyisihan CPC Senior",
+  "roundOrder": 2,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Angka Cantik",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Bintang Ojol",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Cari Angin Keliling Singanesia",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Distribusi Kelompok",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Energi Kandang",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Fate of Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Gajah Malas",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Harta Karun Stompfec",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/H"
+      }
+    },
+    {
+      "code": "I",
+      "title": "Illusory Tree",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-12-scpc-penyisihan/I"
+      }
+    }
+  ]
+}

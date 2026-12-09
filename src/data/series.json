@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "compfest",
+    "name": "COMPFEST",
+    "fullName": "Computer Festival",
+    "organizer": "Universitas Indonesia"
+  },
+  {
+    "slug": "findit",
+    "name": "FIND IT!",
+    "organizer": "Universitas Gadjah Mada"
+  },
+  {
+    "slug": "gcw",
+    "name": "Gunadarma Code Week",
+    "organizer": "Universitas Gunadarma"
+  },
+  {
+    "slug": "joints",
+    "name": "JOINTS",
+    "fullName": "Jogja Information Technology Session",
+    "organizer": "Universitas Gadjah Mada"
+  },
+  {
+    "slug": "schematics",
+    "name": "Schematics",
+    "organizer": "Institut Teknologi Sepuluh Nopember"
+  },
+  {
+    "slug": "veternity",
+    "name": "Veternity"
+  }
+]

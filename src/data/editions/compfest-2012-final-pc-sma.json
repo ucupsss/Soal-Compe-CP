@@ -1,0 +1,64 @@
+{
+  "series": "compfest",
+  "year": 2012,
+  "round": "Final PC SMA",
+  "roundOrder": 3,
+  "problems": [
+    {
+      "code": "A",
+      "title": "DNA Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-jpc-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Lift Karyawan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-jpc-final/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Berlatih Memanah",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-jpc-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Rak Buku",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-jpc-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Bahasa Kuno",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-jpc-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Koefisien Polinomial",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-jpc-final/F"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Patungan Galaksi",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-jpc-final/H"
+      }
+    }
+  ]
+}

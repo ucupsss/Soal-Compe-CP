@@ -1,0 +1,48 @@
+{
+  "series": "compfest",
+  "year": 2011,
+  "round": "Penyisihan PC Mahasiswa",
+  "roundOrder": 2,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Bayar Atau Kabur",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-penyisihan/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Kalimat Logika",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Titik dan Garis",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Coin Change Deluxe",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Sakla Lhompa",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2011-spc-penyisihan/E"
+      }
+    }
+  ]
+}

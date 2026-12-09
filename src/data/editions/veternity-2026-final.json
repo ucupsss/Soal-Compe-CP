@@ -1,0 +1,74 @@
+{
+  "series": "veternity",
+  "year": 2026,
+  "round": "Final",
+  "roundOrder": 2,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "B",
+      "title": "Kurs Sepanjang Jalan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "b.pdf",
+      "difficulty": 1600,
+      "tags": ["floyd-warshall", "two-pointers"],
+      "links": {}
+    },
+    {
+      "code": "G",
+      "title": "Gunung Sewu",
+      "timeLimit": "2 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "g.pdf",
+      "difficulty": 2400,
+      "tags": ["prefix-sum", "two-pointers", "convex-hull-trick", "li-chao-tree"],
+      "links": {}
+    },
+    {
+      "title": "Highway Warna-Warni",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "highway-warna-warni.pdf",
+      "difficulty": 1800,
+      "tags": ["exact-length-walk", "matrix-exponentiation", "bitset"],
+      "links": {}
+    },
+    {
+      "title": "Merger Divisi Ormawa",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "merger-divisi-ormawa.pdf",
+      "difficulty": 2000,
+      "tags": ["dsu", "kruskal-reconstruction-tree", "lca", "binary-lifting"],
+      "links": {}
+    },
+    {
+      "title": "Nity dan Mesin Algoritma",
+      "timeLimit": "3 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "nity-dan-mesin-algoritma.pdf",
+      "difficulty": 2200,
+      "tags": ["aho-corasick", "dp-on-automaton", "complementary-counting"],
+      "links": {}
+    },
+    {
+      "title": "Rantai Transformasi",
+      "timeLimit": "3 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "rantai-transformasi.pdf",
+      "difficulty": 1900,
+      "tags": ["exact-length-walk", "matrix-exponentiation"],
+      "links": {}
+    },
+    {
+      "title": "Tarian Tiga Rune",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "tarian-tiga-rune.pdf",
+      "difficulty": 2500,
+      "tags": ["permutation-group", "no-adjacent-equal", "inclusion-exclusion"],
+      "links": {}
+    }
+  ]
+}

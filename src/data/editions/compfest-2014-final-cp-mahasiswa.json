@@ -1,0 +1,72 @@
+{
+  "series": "compfest",
+  "year": 2014,
+  "round": "Final CP Mahasiswa",
+  "roundOrder": 4,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Jus Tropis",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Meteor Denier",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Amar dan Kina",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Memotong Kue",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Variabel Sangat Bebas",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Flow",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Odd Bubble Sort II",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Majika",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-final/H"
+      }
+    }
+  ]
+}

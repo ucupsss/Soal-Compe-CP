@@ -1,0 +1,189 @@
+{
+  "series": "compfest",
+  "year": 2026,
+  "name": "COMPFEST 18",
+  "round": "Final CPC Senior",
+  "roundOrder": 4,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Adu Takdir Chanek",
+      "tags": [
+        "sieve",
+        "prime-factorization",
+        "dsu"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/A"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1500
+    },
+    {
+      "code": "B",
+      "title": "Bagi Bonnya",
+      "tags": [
+        "prefix-sum",
+        "modular-arithmetic",
+        "dp-data-structure",
+        "segment-tree"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/B"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2100
+    },
+    {
+      "code": "D",
+      "title": "Ditarik Angin",
+      "tags": [
+        "lattice-geometry",
+        "brute-force",
+        "prefix-sum"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/D"
+      },
+      "timeLimit": "4,5 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2500
+    },
+    {
+      "code": "E",
+      "title": "Ekspedisi Bintang",
+      "tags": [
+        "sorting",
+        "combinatorics",
+        "kth-smallest"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/E"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2600
+    },
+    {
+      "code": "F",
+      "title": "Fauna Familiar",
+      "tags": [
+        "tree-dp",
+        "hld",
+        "segment-tree",
+        "misra-gries"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/F"
+      },
+      "timeLimit": "4 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2800
+    },
+    {
+      "code": "G",
+      "title": "Gebyar Festival Prima",
+      "tags": [
+        "sieve",
+        "fractional-programming",
+        "min-cut-closure"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/G"
+      },
+      "timeLimit": "3 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2700
+    },
+    {
+      "code": "H",
+      "title": "Harapan Cahaya Kebijaksanaan",
+      "tags": [
+        "difference-array",
+        "small-state-dp"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/H"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 2000
+    },
+    {
+      "code": "I",
+      "title": "Investigasi Median",
+      "tags": [
+        "vandermonde",
+        "combinatorics",
+        "mos-algorithm"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/I"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2300
+    },
+    {
+      "code": "J",
+      "title": "Jalan Turun",
+      "tags": [
+        "divisor-enumeration",
+        "sieve"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/J"
+      },
+      "timeLimit": "3 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1800
+    },
+    {
+      "code": "K",
+      "title": "Kerajaan Karbit 2",
+      "tags": [
+        "expected-value",
+        "probability"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/K"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1700
+    },
+    {
+      "code": "L",
+      "title": "Letakkan Bunganya",
+      "tags": [
+        "sprague-grundy",
+        "game-theory",
+        "xor-basis"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/L"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2000
+    },
+    {
+      "code": "M",
+      "title": "Matahari Pagi",
+      "tags": [
+        "sorting",
+        "greedy",
+        "invariant"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compest-18-scpc-final/M"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2000
+    }
+  ]
+}

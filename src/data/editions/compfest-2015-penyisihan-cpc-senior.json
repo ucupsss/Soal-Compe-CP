@@ -1,0 +1,49 @@
+{
+  "series": "compfest",
+  "year": 2015,
+  "name": "COMPFEST 7",
+  "round": "Penyisihan CPC Senior",
+  "roundOrder": 2,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Euis",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-7-scpc-penyisihan/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Jajar Genjang Pascal",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-7-scpc-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Next Balanced Parentheses",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-7-scpc-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Jalan-Jalan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-7-scpc-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Naik Turun",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-7-scpc-penyisihan/E"
+      }
+    }
+  ]
+}

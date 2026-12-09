@@ -1,0 +1,200 @@
+{
+  "series": "compfest",
+  "year": 2025,
+  "name": "COMPFEST 17",
+  "round": "Penyisihan CPC Senior",
+  "roundOrder": 2,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Asiknya Permainan Kartu",
+      "tags": [
+        "invariant",
+        "ad-hoc"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/A"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 900
+    },
+    {
+      "code": "B",
+      "title": "Belajar Bit",
+      "tags": [
+        "greedy",
+        "bitwise"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/B"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1500
+    },
+    {
+      "code": "C",
+      "title": "Chaneksia dan Kereta Berhantu",
+      "tags": [
+        "sweep-line",
+        "fenwick-tree",
+        "coordinate-compression"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/C"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "512 MB",
+      "difficulty": 2000
+    },
+    {
+      "code": "D",
+      "title": "Dango Berkeluarga",
+      "tags": [
+        "binary-search-answer",
+        "greedy"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/D"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1200
+    },
+    {
+      "code": "E",
+      "title": "Eksperimen Slime",
+      "tags": [
+        "cyclic-convolution",
+        "binary-exponentiation"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/E"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "512 MB",
+      "difficulty": 2100
+    },
+    {
+      "code": "F",
+      "title": "Fantastisnya Pulau Langit",
+      "tags": [
+        "bitwise",
+        "contribution-technique",
+        "combinatorics",
+        "tree-dp"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/F"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "512 MB",
+      "difficulty": 2300
+    },
+    {
+      "code": "G",
+      "title": "Gerbang Keadilan",
+      "tags": [
+        "dsu-parity",
+        "binary-search",
+        "offline-queries"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/G"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2300
+    },
+    {
+      "code": "H",
+      "title": "Harapan dan Mimpi",
+      "tags": [
+        "fibonacci",
+        "matrix-exponentiation"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/H"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1700
+    },
+    {
+      "code": "I",
+      "title": "Istana Ilusi",
+      "tags": [
+        "counting-dp",
+        "complementary-counting"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/I"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2300
+    },
+    {
+      "code": "J",
+      "title": "Jempol",
+      "tags": [
+        "monotonic-stack-queue",
+        "sparse-table"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/J"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2100
+    },
+    {
+      "code": "K",
+      "title": "Kerajaan Karbit",
+      "tags": [
+        "binary-search-answer",
+        "sorting",
+        "greedy"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/K"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1600
+    },
+    {
+      "code": "L",
+      "title": "Libur Lama",
+      "tags": [
+        "bitwise",
+        "euler-tour",
+        "segment-tree",
+        "lazy-propagation"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/L"
+      },
+      "timeLimit": "10 detik",
+      "memoryLimit": "1024 MB",
+      "difficulty": 2200
+    },
+    {
+      "code": "M",
+      "title": "Master Palindrom",
+      "tags": [
+        "greedy",
+        "string-hashing",
+        "two-pointers"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-penyisihan/M"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 1700
+    }
+  ]
+}

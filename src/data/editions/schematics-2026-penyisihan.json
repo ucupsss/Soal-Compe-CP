@@ -1,0 +1,165 @@
+{
+  "series": "schematics",
+  "year": 2026,
+  "name": "Schematics NPC 2026",
+  "round": "Penyisihan",
+  "roundOrder": 1,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Space-Time Reversal",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "space-time-reversal.pdf",
+      "difficulty": 800,
+      "tags": [
+        "greedy",
+        "sorting"
+      ],
+      "links": {}
+    },
+    {
+      "code": "C",
+      "title": "Batu Bertuah",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "batu-bertuah.pdf",
+      "difficulty": 1200,
+      "tags": [
+        "gcd",
+        "prefix-sum"
+      ],
+      "links": {}
+    },
+    {
+      "code": "E",
+      "title": "Bingkai Geser",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "bingkai-geser.pdf",
+      "difficulty": 1900,
+      "tags": [
+        "monotonic-stack-queue",
+        "dp-data-structure",
+        "implementation"
+      ],
+      "links": {}
+    },
+    {
+      "code": "G",
+      "title": "Permainan Bom Silang",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "permainan-bom-silang.pdf",
+      "difficulty": 1500,
+      "tags": [
+        "prefix-sum-2d",
+        "modular-arithmetic"
+      ],
+      "links": {}
+    },
+    {
+      "code": "I",
+      "title": "Teman Asrama",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "teman-asrama.pdf",
+      "difficulty": 2400,
+      "tags": [
+        "sorting",
+        "sweep-line",
+        "interval-graph",
+        "sparse-table"
+      ],
+      "links": {}
+    },
+    {
+      "code": "",
+      "title": "Pisi Membangun Jalur Kereta",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "pisi-membangun-jalur-kereta.pdf",
+      "difficulty": 2700,
+      "tags": [
+        "tree-dp",
+        "counting-dp",
+        "expected-value",
+        "lca",
+        "modular-arithmetic"
+      ],
+      "links": {}
+    },
+    {
+      "code": "",
+      "title": "Pisi Mengacak Array",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "pisi-mengacak-array.pdf",
+      "difficulty": 2600,
+      "tags": [
+        "segment-tree",
+        "counting-dp",
+        "combinatorics",
+        "linear-extensions",
+        "modular-arithmetic"
+      ],
+      "links": {}
+    },
+    {
+      "code": "",
+      "title": "Clue Perkalian",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "clue-perkalian.pdf",
+      "difficulty": 1900,
+      "tags": [
+        "combinatorics",
+        "stars-and-bars",
+        "prime-factorization",
+        "modular-arithmetic"
+      ],
+      "links": {}
+    },
+    {
+      "code": "",
+      "title": "Erased Digit",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "erased-digit.pdf",
+      "difficulty": 1800,
+      "tags": [
+        "contribution-technique",
+        "prefix-sum",
+        "modular-arithmetic"
+      ],
+      "links": {}
+    },
+    {
+      "code": "",
+      "title": "Jutsu Super",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "pdf": "jutsu-super.pdf",
+      "difficulty": 1800,
+      "tags": [
+        "manacher",
+        "implementation"
+      ],
+      "links": {}
+    },
+    {
+      "code": "",
+      "title": "Medan Elmax",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "medan-elmax.pdf",
+      "difficulty": 2000,
+      "tags": [
+        "segment-tree",
+        "implementation"
+      ],
+      "links": {}
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "series": "joints",
+  "year": 2026,
+  "round": "Final",
+  "roundOrder": 2,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Pasang Ubin",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "a.pdf",
+      "difficulty": 1200,
+      "tags": ["gcd", "euler-totient", "sieve"],
+      "links": {}
+    },
+    {
+      "code": "B",
+      "title": "Pemotongan Kayu",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "b.pdf",
+      "difficulty": 2200,
+      "tags": ["gcd", "subarray-gcd", "sparse-table", "prefix-sum", "binary-search"],
+      "links": {}
+    },
+    {
+      "code": "C1",
+      "title": "Membagikan Buah (Versi Mudah)",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "c1.pdf",
+      "difficulty": 1300,
+      "tags": ["brute-force", "bitmask-enumeration"],
+      "links": {}
+    },
+    {
+      "code": "C2",
+      "title": "Membagikan Buah (Versi Sulit)",
+      "timeLimit": "3 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "c2.pdf",
+      "difficulty": 2200,
+      "tags": ["meet-in-the-middle", "bitmask-enumeration", "sorting", "two-pointers"],
+      "links": {}
+    },
+    {
+      "code": "D",
+      "title": "Pembaruan Jaringan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "d.pdf",
+      "difficulty": 2500,
+      "tags": ["tree-dp", "linear-extensions", "subtree-merging"],
+      "links": {}
+    },
+    {
+      "code": "E",
+      "title": "Dinding Poster",
+      "timeLimit": "4 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "e.pdf",
+      "difficulty": 2400,
+      "tags": ["sweep-line", "offline-queries", "segment-tree", "lazy-propagation", "coordinate-compression"],
+      "links": {}
+    },
+    {
+      "code": "F",
+      "title": "Rute Pemandangan",
+      "timeLimit": "3 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "f.pdf",
+      "difficulty": 2400,
+      "tags": ["centroid-decomposition", "fenwick-tree", "offline-queries"],
+      "links": {}
+    },
+    {
+      "code": "G",
+      "title": "Lampion Jembatan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "g.pdf",
+      "difficulty": 2300,
+      "tags": ["segment-tree", "lazy-propagation", "monotonic-stack-queue"],
+      "links": {}
+    },
+    {
+      "code": "H",
+      "title": "Cincin Reaktor",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "h.pdf",
+      "difficulty": 2000,
+      "tags": ["difference-array", "median-trick", "circular-array"],
+      "links": {}
+    },
+    {
+      "code": "I",
+      "title": "Penaklukan Monster",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "i.pdf",
+      "difficulty": 1800,
+      "tags": ["sorting", "exchange-argument", "deadline-scheduling", "priority-queue"],
+      "links": {}
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "series": "compfest",
+  "year": 2025,
+  "name": "COMPFEST 17",
+  "round": "Final CPC Senior",
+  "roundOrder": 4,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Adiksi Zigzag",
+      "tags": [
+        "counting-dp",
+        "fenwick-tree",
+        "coordinate-compression"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/A"
+      },
+      "timeLimit": "3,5 detik",
+      "memoryLimit": "1024 MB",
+      "difficulty": 2600
+    },
+    {
+      "code": "B",
+      "title": "Bertarung dengan Matematika",
+      "tags": [
+        "functional-graph",
+        "fenwick-tree",
+        "euler-tour",
+        "binary-lifting"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/B"
+      },
+      "timeLimit": "3 detik",
+      "memoryLimit": "512 MB",
+      "difficulty": 2300
+    },
+    {
+      "code": "C",
+      "title": "Chaneka di Negeri Ajaib",
+      "tags": [
+        "recursive-descent",
+        "binary-search",
+        "prefix-sum"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/C"
+      },
+      "timeLimit": "2,5 detik",
+      "memoryLimit": "512 MB",
+      "difficulty": 2500
+    },
+    {
+      "code": "D",
+      "title": "Dunia Mimpi",
+      "tags": [
+        "permutation-cycles",
+        "contribution-technique",
+        "combinatorics",
+        "sorting"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/D"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2200
+    },
+    {
+      "code": "E",
+      "title": "Eliminasi Rute 2",
+      "tags": [
+        "constructive",
+        "binary-representation",
+        "lattice-paths"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/E"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2400
+    },
+    {
+      "code": "F",
+      "title": "Fantastisnya Pulau Langit 2",
+      "tags": [
+        "contribution-technique",
+        "tree-dp",
+        "lca",
+        "coordinate-compression"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/F"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "512 MB",
+      "difficulty": 2800
+    },
+    {
+      "code": "G",
+      "title": "Gabung Bilangan",
+      "tags": [
+        "constructive"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/G"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2000
+    },
+    {
+      "code": "H",
+      "title": "Hidup Gula Bahagia",
+      "tags": [
+        "greedy",
+        "sorting",
+        "case-analysis"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/H"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2100
+    },
+    {
+      "code": "I",
+      "title": "Inspeksi Menara Laser",
+      "tags": [
+        "sweep-line",
+        "coordinate-compression",
+        "simulation",
+        "sorting"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/I"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2500
+    },
+    {
+      "code": "J",
+      "title": "Jalur Lari",
+      "tags": [
+        "sos-dp",
+        "sqrt-decomposition",
+        "bitwise"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/J"
+      },
+      "timeLimit": "1,5 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2500
+    },
+    {
+      "code": "K",
+      "title": "Keliling di Pohon Tajam",
+      "tags": [
+        "expected-value",
+        "tree-dp",
+        "rerooting"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/K"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2000
+    },
+    {
+      "code": "L",
+      "title": "Lampunya Dinyalakan",
+      "tags": [
+        "scc",
+        "topological-sort",
+        "chebyshev-distance",
+        "constructive"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/L"
+      },
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2100
+    },
+    {
+      "code": "M",
+      "title": "Menara Magnet",
+      "tags": [
+        "combinatorics",
+        "greedy"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-17-scpc-final/M"
+      },
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "difficulty": 2600
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "series": "compfest",
+  "year": 2018,
+  "name": "COMPFEST 10",
+  "round": "Penyisihan CPC Senior",
+  "roundOrder": 2,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Origami Tempel",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-penyisihan/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Drone Pak Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Mencari Tempat",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Memperpanjang Barisan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Mari Membaca",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-penyisihan/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Jelajah Kota",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-penyisihan/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "FPB Terbesar",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-penyisihan/G"
+      }
+    }
+  ]
+}

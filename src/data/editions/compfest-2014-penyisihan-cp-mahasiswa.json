@@ -1,0 +1,48 @@
+{
+  "series": "compfest",
+  "year": 2014,
+  "round": "Penyisihan CP Mahasiswa",
+  "roundOrder": 2,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Random Generator",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-penyisihan/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Distortion World",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Auto Complete",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Main Batu Lagi",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Toni Vs Tere",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2014-scp-penyisihan/E"
+      }
+    }
+  ]
+}

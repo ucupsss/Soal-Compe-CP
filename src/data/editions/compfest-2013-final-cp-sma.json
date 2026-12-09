@@ -1,0 +1,72 @@
+{
+  "series": "compfest",
+  "year": 2013,
+  "round": "Final CP SMA",
+  "roundOrder": 3,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Laser Ajaib",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Password Internet Banking",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Berhitung",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Gudang Kardus",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Kuis Chanek",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Dinas Perhubungan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Pembiakan Selektif",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Pipa Bocor",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2013-jcp-final/H"
+      }
+    }
+  ]
+}

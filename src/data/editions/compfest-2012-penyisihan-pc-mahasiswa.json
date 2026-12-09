@@ -1,0 +1,40 @@
+{
+  "series": "compfest",
+  "year": 2012,
+  "round": "Penyisihan PC Mahasiswa",
+  "roundOrder": 2,
+  "problems": [
+    {
+      "code": "B",
+      "title": "Rantai Cantik",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-spc-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Ukiran Pedang",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-spc-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Cokelat Batangan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-spc-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Petualangan Codemon",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-2012-spc-penyisihan/E"
+      }
+    }
+  ]
+}

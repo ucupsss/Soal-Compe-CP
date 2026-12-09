@@ -1,0 +1,69 @@
+{
+  "series": "veternity",
+  "year": 2026,
+  "round": "Penyisihan",
+  "roundOrder": 1,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Gulungan Mantra Terpendek",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "a.pdf",
+      "difficulty": 2100,
+      "tags": ["de-bruijn-graph", "bfs", "bitmask-dp", "path-reconstruction"],
+      "links": {}
+    },
+    {
+      "code": "B",
+      "title": "Veter dan Rute Menuju Solo",
+      "timeLimit": "1 detik",
+      "memoryLimit": "64 MB",
+      "pdf": "b.pdf",
+      "difficulty": 1500,
+      "tags": ["reachability-dp", "path-reconstruction", "implementation"],
+      "links": {}
+    },
+    {
+      "code": "C",
+      "title": "Kartu Misterius dari Penyihir",
+      "timeLimit": "1 detik",
+      "memoryLimit": "64 MB",
+      "pdf": "c.pdf",
+      "difficulty": 900,
+      "tags": ["brute-force", "permutation-enumeration", "fraction-arithmetic"],
+      "links": {}
+    },
+    {
+      "code": "D",
+      "title": "Veteran Labirin Kristal",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "d.pdf",
+      "difficulty": 1700,
+      "tags": ["dag-dp", "budget-dp", "counting-optimal-paths"],
+      "links": {}
+    },
+    {
+      "code": "E",
+      "title": "Reservasi Ruang Podcast",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "e.pdf",
+      "difficulty": 1400,
+      "tags": ["sorting", "binary-search", "weighted-interval-scheduling"],
+      "links": {}
+    },
+    {
+      "code": "F",
+      "title": "Kirim Barang",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "f.pdf",
+      "difficulty": 1300,
+      "tags": ["binary-search-answer", "greedy"],
+      "links": {}
+    }
+  ]
+}

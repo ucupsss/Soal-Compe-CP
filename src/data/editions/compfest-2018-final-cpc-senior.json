@@ -1,0 +1,73 @@
+{
+  "series": "compfest",
+  "year": 2018,
+  "name": "COMPFEST 10",
+  "round": "Final CPC Senior",
+  "roundOrder": 4,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Tumpukan Terbesar",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Fenomena KPK",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Pak Chanek Dan Stack",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Mengamankan Bom",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Persegi Putar",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Musuh Udara",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Pertempuran Kuda",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Rekaman Antrean",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-x-scpc-final/H"
+      }
+    }
+  ]
+}

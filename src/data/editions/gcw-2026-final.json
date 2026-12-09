@@ -1,0 +1,187 @@
+{
+  "series": "gcw",
+  "year": 2026,
+  "name": "Gunadarma Code Week 2.0",
+  "round": "Final",
+  "roundOrder": 2,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Pain In Commuting",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "pain-in-commuting.pdf",
+      "difficulty": 1800,
+      "tags": [
+        "bottleneck-path",
+        "dsu",
+        "dijkstra",
+        "sorting"
+      ],
+      "links": {}
+    },
+    {
+      "code": "E",
+      "title": "Jadwal Operasi Darurat",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "jadwal-operasi-darurat.pdf",
+      "difficulty": 2100,
+      "tags": [
+        "deadline-scheduling",
+        "invariant",
+        "greedy",
+        "priority-queue",
+        "sorting"
+      ],
+      "links": {}
+    },
+    {
+      "code": "H",
+      "title": "Analisis Zona High-Press",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "analisis-zona-high-press.pdf",
+      "difficulty": 1600,
+      "tags": [
+        "convex-hull",
+        "geometry"
+      ],
+      "links": {}
+    },
+    {
+      "code": "I",
+      "title": "Anomali Garis Waktu Multiverse",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "anomali-garis-waktu-multiverse.pdf",
+      "difficulty": 1700,
+      "tags": [
+        "lca",
+        "binary-lifting"
+      ],
+      "links": {}
+    },
+    {
+      "code": "K",
+      "title": "Fan Meeting",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "fan-meeting.pdf",
+      "difficulty": 1700,
+      "tags": [
+        "multi-source-bfs",
+        "bfs"
+      ],
+      "links": {}
+    },
+    {
+      "code": "L",
+      "title": "Sistem Penjadwalan Magang Perusahaan AI",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "sistem-penjadwalan-magang-perusahaan-ai.pdf",
+      "difficulty": 2700,
+      "tags": [
+        "aliens-trick",
+        "dp-data-structure",
+        "fenwick-tree",
+        "coordinate-compression"
+      ],
+      "links": {}
+    },
+    {
+      "code": "N",
+      "title": "Menara Energi Melingkar",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "menara-energi-melingkar.pdf",
+      "difficulty": 2700,
+      "tags": [
+        "chip-firing",
+        "invariant",
+        "circular-array"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Akselerasi AI Auto-Grader GCW 2.0",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "akselerasi-ai-auto-grader-gcw-2-0.pdf",
+      "difficulty": 1700,
+      "tags": [
+        "dijkstra",
+        "layered-graph"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Jejak Kontur",
+      "timeLimit": "3 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "jejak-kontur.pdf",
+      "difficulty": 2200,
+      "tags": [
+        "geometry",
+        "contour-tracing",
+        "hash-map"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Kurir Musiman",
+      "timeLimit": "4 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "kurir-musiman.pdf",
+      "difficulty": 2500,
+      "tags": [
+        "dynamic-connectivity",
+        "dsu-rollback",
+        "offline-queries"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Papan Faktor Nusantara",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "papan-faktor-nusantara.pdf",
+      "difficulty": 2000,
+      "tags": [
+        "nim",
+        "sprague-grundy",
+        "sieve",
+        "prime-factorization"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Peta Palung Nusantara",
+      "timeLimit": "4 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "peta-palung-nusantara.pdf",
+      "difficulty": 2300,
+      "tags": [
+        "weighted-dsu",
+        "case-analysis"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Tiga Muara Flobor",
+      "timeLimit": "4 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "tiga-muara-flobor.pdf",
+      "difficulty": 2900,
+      "tags": [
+        "convex-hull",
+        "minkowski-sum",
+        "dag-dp",
+        "geometry"
+      ],
+      "links": {}
+    }
+  ]
+}

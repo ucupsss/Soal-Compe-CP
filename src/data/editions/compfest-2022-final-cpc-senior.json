@@ -1,0 +1,113 @@
+{
+  "series": "compfest",
+  "year": 2022,
+  "name": "COMPFEST 14",
+  "round": "Final CPC Senior",
+  "roundOrder": 4,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Atur Bola Kristal",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Batu Bata dan Tas",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Campuran Bersyarat",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Daya Laser Berbahaya",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Evaluasi Rasionalitas",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/E"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Faktorisasi N+M",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/F"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Gelombang Tanah",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/G"
+      }
+    },
+    {
+      "code": "H",
+      "title": "Hati yang Menggantung",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/H"
+      }
+    },
+    {
+      "code": "I",
+      "title": "Iterasi Salah",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/I"
+      }
+    },
+    {
+      "code": "J",
+      "title": "Jumbo Ekstra Keju 2",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/J"
+      }
+    },
+    {
+      "code": "K",
+      "title": "Kartu Pengetahuan",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/K"
+      }
+    },
+    {
+      "code": "L",
+      "title": "Lihmuf Sorting",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/L"
+      }
+    },
+    {
+      "code": "M",
+      "title": "Manipulasi Pohon Mex",
+      "tags": [],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/compfest-14-scpc-final/M"
+      }
+    }
+  ]
+}

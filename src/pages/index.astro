@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import { SearchForm, SectionHeading, StatCards } from '../components/bits';
+import { LinkList, TagIndex } from '../components/lists';
+import { problems, seriesList, tagCounts } from '../lib/data';
+import { recentEditionRows, seriesRows } from '../lib/rows';
+import { href } from '../lib/url';
+import { usedTagGroups } from '../lib/view';
+
+const stats = [
+  { label: 'Soal', value: problems.length },
+  { label: 'Lomba', value: seriesList.length },
+  { label: 'Tag', value: tagCounts().size },
+];
+---
+
+<Base>
+  <div class="grid items-end gap-8 md:grid-cols-[minmax(0,1fr)_19rem]">
+    <div>
+      <h1 class="font-heading text-4xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-5xl">
+        Arsip soal competitive programming Indonesia.
+      </h1>
+      <p class="mt-4 max-w-xl text-[17px] text-foreground/75">
+        Soal dari lomba-lomba CP di Indonesia, dikumpulkan per lomba dan per tahun, lalu ditandai dengan tag teknik yang
+        spesifik.
+      </p>
+    </div>
+    <StatCards stats={stats} />
+  </div>
+
+  <div class="mt-8">
+    <SearchForm action={href('/soal/')} />
+  </div>
+
+  <section class="mt-14">
+    <SectionHeading title="Lomba" aside="semua lomba" asideHref={href('/lomba/')} />
+    <LinkList rows={seriesRows()} empty="Belum ada lomba." />
+  </section>
+
+  <section class="mt-12">
+    <SectionHeading title="Baru ditambahkan" />
+    <LinkList rows={recentEditionRows()} empty="Belum ada edisi." />
+  </section>
+
+  <section class="mt-12">
+    <SectionHeading title="Jelajah lewat tag" aside="indeks tag" asideHref={href('/tag/')} />
+    <TagIndex groups={usedTagGroups()} />
+  </section>
+</Base>

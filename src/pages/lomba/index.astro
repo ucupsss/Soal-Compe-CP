@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SectionHeading } from '../../components/bits';
+import { LinkList } from '../../components/lists';
+import { seriesList } from '../../lib/data';
+import { seriesRows } from '../../lib/rows';
+---
+
+<Base title="Lomba">
+  <h1 class="font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">Lomba</h1>
+  <p class="mt-3 max-w-xl text-foreground/75">Pilih lomba untuk melihat soalnya dari tahun ke tahun.</p>
+
+  <section class="mt-10">
+    <SectionHeading title="Semua lomba" aside={`${seriesList.length} lomba`} />
+    <LinkList rows={seriesRows()} empty="Belum ada lomba." />
+  </section>
+</Base>

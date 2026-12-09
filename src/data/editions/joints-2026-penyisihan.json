@@ -1,0 +1,109 @@
+{
+  "series": "joints",
+  "year": 2026,
+  "round": "Penyisihan",
+  "roundOrder": 1,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Kunci Brankas",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "a.pdf",
+      "difficulty": 1000,
+      "tags": ["sorting", "modular-arithmetic", "circular-array"],
+      "links": {}
+    },
+    {
+      "code": "B",
+      "title": "Mencapai Keseimbangan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "b.pdf",
+      "difficulty": 1700,
+      "tags": ["prefix-sum", "hash-map", "binary-search", "case-analysis"],
+      "links": {}
+    },
+    {
+      "code": "C",
+      "title": "Nilai Sosial",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "c.pdf",
+      "difficulty": 1800,
+      "tags": ["tree-dp", "rerooting"],
+      "links": {}
+    },
+    {
+      "code": "D",
+      "title": "Spanduk Kemerdekaan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "d.pdf",
+      "difficulty": 1900,
+      "tags": ["interval-graph", "perfect-elimination-ordering", "sweep-line", "priority-queue", "counting-colorings"],
+      "links": {}
+    },
+    {
+      "code": "E",
+      "title": "Merintis Usaha",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "e.pdf",
+      "difficulty": 1900,
+      "tags": ["diophantine", "gcd", "coprime-pairs"],
+      "links": {}
+    },
+    {
+      "code": "F",
+      "title": "Garis Pantai",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "f.pdf",
+      "difficulty": 1600,
+      "tags": ["sorting", "prefix-sum", "binary-search", "piecewise-linear"],
+      "links": {}
+    },
+    {
+      "code": "G1",
+      "title": "Kolaborasi Selebgram dan Kreator (Versi Mudah)",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "g1.pdf",
+      "difficulty": 1200,
+      "tags": ["prefix-sum-2d", "brute-force"],
+      "links": {}
+    },
+    {
+      "code": "G2",
+      "title": "Kolaborasi Selebgram dan Kreator (Versi Sulit)",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "g2.pdf",
+      "difficulty": 1600,
+      "tags": ["kadane", "max-sum-subrectangle"],
+      "links": {}
+    },
+    {
+      "code": "H",
+      "title": "Peluncuran Kargo Orbital",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "h.pdf",
+      "difficulty": 2100,
+      "tags": ["sorting", "exchange-argument", "convex-hull-trick"],
+      "links": {}
+    },
+    {
+      "code": "I",
+      "title": "Sabotase Jaringan",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "i.pdf",
+      "difficulty": 2000,
+      "tags": ["dijkstra", "reverse-graph", "game-on-graph"],
+      "links": {}
+    }
+  ]
+}
