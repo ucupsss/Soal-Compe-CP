@@ -1,0 +1,96 @@
+{
+  "series": "findit",
+  "year": 2025,
+  "round": "Penyisihan",
+  "roundOrder": 1,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Mencari Kuda",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 2200,
+      "tags": [
+        "combinatorics",
+        "inclusion-exclusion",
+        "counting-dp",
+        "sorting"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-penyisihan/A"
+      }
+    },
+    {
+      "code": "B",
+      "title": "Mencari Nama Permainan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 1900,
+      "tags": [
+        "greedy",
+        "priority-queue"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-penyisihan/B"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Mencari Permata",
+      "timeLimit": "1 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 1800,
+      "tags": [
+        "combinatorics",
+        "inclusion-exclusion",
+        "binary-exponentiation"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-penyisihan/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Mencari Permutasi",
+      "timeLimit": "1.5 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 2200,
+      "tags": [
+        "treap",
+        "ad-hoc"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-penyisihan/D"
+      }
+    },
+    {
+      "code": "E",
+      "title": "Mencari Kereta",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 1300,
+      "tags": [
+        "greedy"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-penyisihan/E"
+      }
+    },
+    {
+      "code": "G",
+      "title": "Mencari Potongan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 2000,
+      "tags": [
+        "circular-array",
+        "prefix-sum",
+        "binary-search"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-penyisihan/G"
+      }
+    }
+  ]
+}

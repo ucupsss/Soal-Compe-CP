@@ -214,6 +214,10 @@
       {
         "slug": "weighted-dsu",
         "name": "DSU with Potentials"
+      },
+      {
+        "slug": "treap",
+        "name": "Implicit Treap"
       }
     ]
   },

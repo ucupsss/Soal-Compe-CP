@@ -1,0 +1,157 @@
+{
+  "series": "findit",
+  "year": 2025,
+  "round": "Final",
+  "roundOrder": 2,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Mencari Karakter 2025",
+      "timeLimit": "7.5 detik",
+      "memoryLimit": "512 MB",
+      "difficulty": 2000,
+      "tags": [
+        "counting-dp",
+        "recursive-descent"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/A"
+      }
+    },
+    {
+      "code": "B1",
+      "title": "Mencari Posisi Jendela (Mudah)",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 2300,
+      "tags": [
+        "expected-value",
+        "closed-form",
+        "modular-arithmetic"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/B1"
+      }
+    },
+    {
+      "code": "B2",
+      "title": "Mencari Posisi Jendela (Sulit)",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 2700,
+      "tags": [
+        "expected-value",
+        "contribution-technique",
+        "combinatorics",
+        "modular-arithmetic"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/B2"
+      }
+    },
+    {
+      "code": "C",
+      "title": "Mencari Lukisan",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 2000,
+      "tags": [
+        "counting-colorings",
+        "combinatorics",
+        "binary-exponentiation"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/C"
+      }
+    },
+    {
+      "code": "D",
+      "title": "Mencari Bendera",
+      "timeLimit": "1 detik",
+      "memoryLimit": "64 MB",
+      "difficulty": 900,
+      "tags": [
+        "implementation"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/D"
+      }
+    },
+    {
+      "code": "E1",
+      "title": "Mencari Listrik 1",
+      "timeLimit": "3 detik",
+      "memoryLimit": "1024 MB",
+      "difficulty": 2300,
+      "tags": [
+        "chebyshev-distance",
+        "offline-queries",
+        "sweep-line",
+        "fenwick-tree",
+        "coordinate-compression"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/E1"
+      }
+    },
+    {
+      "code": "E2",
+      "title": "Mencari Listrik 2",
+      "timeLimit": "3 detik",
+      "memoryLimit": "1024 MB",
+      "difficulty": 2000,
+      "tags": [
+        "multi-source-bfs",
+        "sqrt-decomposition"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/E2"
+      }
+    },
+    {
+      "code": "F",
+      "title": "Mencari Yang Terakhir",
+      "timeLimit": "1 detik",
+      "memoryLimit": "128 MB",
+      "difficulty": 2000,
+      "tags": [
+        "sprague-grundy",
+        "game-theory",
+        "sieve",
+        "prime-factorization"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/F"
+      }
+    },
+    {
+      "code": "G1",
+      "title": "Mencari Duplikat (Mudah)",
+      "timeLimit": "3.5 detik",
+      "memoryLimit": "1024 MB",
+      "difficulty": 2600,
+      "tags": [
+        "counting-dp",
+        "combinatorics"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/G1"
+      }
+    },
+    {
+      "code": "G2",
+      "title": "Mencari Duplikat (Sulit)",
+      "timeLimit": "6 detik",
+      "memoryLimit": "1024 MB",
+      "difficulty": 3000,
+      "tags": [
+        "counting-dp",
+        "combinatorics"
+      ],
+      "links": {
+        "tlx": "https://tlx.toki.id/problems/find-it-2025-cp-final/G2"
+      }
+    }
+  ]
+}
