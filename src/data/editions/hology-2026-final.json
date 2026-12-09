@@ -1,0 +1,118 @@
+{
+  "series": "hology",
+  "year": 2026,
+  "name": "Hology 2026",
+  "round": "Final",
+  "roundOrder": 2,
+  "tagsVerified": false,
+  "problems": [
+    {
+      "code": "A",
+      "title": "Bunga Tarsyuk",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "bunga-tarsyuk.pdf",
+      "difficulty": 1700,
+      "tags": [
+        "harmonic-sum",
+        "hash-map",
+        "simulation"
+      ],
+      "links": {}
+    },
+    {
+      "code": "B",
+      "title": "Jaringan Monolit",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "jaringan-monolit.pdf",
+      "difficulty": 1900,
+      "tags": [
+        "gcd",
+        "subarray-gcd",
+        "dsu",
+        "greedy"
+      ],
+      "links": {}
+    },
+    {
+      "code": "C",
+      "title": "Kristal",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "kristal.pdf",
+      "difficulty": 2300,
+      "tags": [
+        "interval-dp"
+      ],
+      "links": {}
+    },
+    {
+      "code": "F",
+      "title": "Energy Cores",
+      "timeLimit": "2 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "energy-cores.pdf",
+      "difficulty": 2400,
+      "tags": [
+        "sqrt-decomposition",
+        "fenwick-tree"
+      ],
+      "links": {}
+    },
+    {
+      "code": "G",
+      "title": "Ruang Faktor",
+      "timeLimit": "1 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "ruang-faktor.pdf",
+      "difficulty": 1700,
+      "tags": [
+        "prime-factorization",
+        "sieve",
+        "dsu"
+      ],
+      "links": {}
+    },
+    {
+      "code": "H",
+      "title": "Jalur Aman Belobog",
+      "timeLimit": "2 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "jalur-aman-belobog.pdf",
+      "difficulty": 2100,
+      "tags": [
+        "dsu",
+        "greedy",
+        "sorting"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Harmoni Gamelan",
+      "timeLimit": "3 detik",
+      "memoryLimit": "256 MB",
+      "pdf": "harmoni-gamelan.pdf",
+      "difficulty": 2600,
+      "tags": [
+        "divisor-enumeration",
+        "two-pointers",
+        "hash-map"
+      ],
+      "links": {}
+    },
+    {
+      "title": "Cyclic Ledger",
+      "timeLimit": "2 detik",
+      "memoryLimit": "512 MB",
+      "pdf": "cyclic-ledger.pdf",
+      "difficulty": 2700,
+      "tags": [
+        "segment-tree",
+        "lazy-propagation",
+        "circular-array"
+      ],
+      "links": {}
+    }
+  ]
+}
